@@ -1,4 +1,6 @@
-# ISM2411 Capstone Project 
+# ISM2411 Capstone Project - Finance Analysis
+
+[![Capstone video](https://www.youtube.com/watch?v=paPMz3D-3vY)
 
 Logan Walters
 
